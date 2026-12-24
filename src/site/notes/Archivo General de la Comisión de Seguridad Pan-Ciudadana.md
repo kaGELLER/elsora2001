@@ -6,11 +6,13 @@ Acceso libre y público no restringido a la base de datos de la Comisión de Seg
 
 ```base
 views:
-  - type: table
+  - type: list
     name: View
     filters:
       and:
         - note["dg-publish"] == true
+    order:
+      - file.name
     sort:
       - property: file.mtime
         direction: DESC
