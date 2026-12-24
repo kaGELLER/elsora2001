@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/activos/elsora/mismatch/","noteIcon":"2","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/activos/elsora/mismatch/","noteIcon":"1","dg-note-properties":{}}
 ---
 
 David Blaie

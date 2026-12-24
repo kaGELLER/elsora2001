@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/fuera-de-servicio/cardo/","noteIcon":"2","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/fuera-de-servicio/cardo/","noteIcon":"1","dg-note-properties":{}}
 ---
 
 Luca Vázquez (1958-1992)

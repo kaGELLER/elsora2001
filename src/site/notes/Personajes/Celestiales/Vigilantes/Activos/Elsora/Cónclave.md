@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/activos/elsora/conclave/","noteIcon":"2","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/activos/elsora/conclave/","noteIcon":"1","dg-note-properties":{}}
 ---
 
 #Cónclave

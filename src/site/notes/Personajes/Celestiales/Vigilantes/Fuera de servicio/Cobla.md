@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/fuera-de-servicio/cobla/","noteIcon":"2","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/fuera-de-servicio/cobla/","noteIcon":"1","dg-note-properties":{}}
 ---
 
 Han Skye (1964-1992)

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/humanos-y-otros/mas-belyoud/","noteIcon":"2","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/humanos-y-otros/mas-belyoud/","noteIcon":"1","dg-note-properties":{}}
 ---
 
 Jefe criminal humano de la [[Grupos/Mundo criminal/Maison de l'Armistice\|Maison de l'Armistice]].

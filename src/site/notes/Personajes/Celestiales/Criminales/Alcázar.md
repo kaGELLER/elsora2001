@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/criminales/alcazar/","noteIcon":"2","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/criminales/alcazar/","noteIcon":"1","dg-note-properties":{}}
 ---
 
 #Chiaroscuro
