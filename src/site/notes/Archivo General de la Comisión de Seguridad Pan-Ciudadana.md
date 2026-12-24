@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/archivo-general-de-la-comision-de-seguridad-pan-ciudadana/","tags":["gardenEntry"],"noteIcon":"2","ctime":"2026-12-24T12:18:56.158+01:00","mtime":"2026-12-24T17:17:19.291+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/archivo-general-de-la-comision-de-seguridad-pan-ciudadana/","tags":["gardenEntry"],"noteIcon":"2","ctime":"2026-12-24T12:18:56.158+01:00","mtime":"2026-12-24T17:24:29.387+01:00","dg-note-properties":{}}
 ---
 
 Acceso libre y público no restringido a la base de datos de la Comisión de Seguridad Pan-Ciudadana.
 
-**Últimas incorporaciones a la base de datos:**
+### Últimas incorporaciones a la base de datos:
 
 ```base
 views:
