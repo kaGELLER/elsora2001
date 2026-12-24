@@ -1,4 +1,4 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/criminales/ballad/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/criminales/ballad/","noteIcon":"2","dg-note-properties":{}}
 ---
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/grupos/gobierno-e-instituciones/gobierno-de-elsora/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/grupos/gobierno-e-instituciones/gobierno-de-elsora/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 [[Lugares/Distritos/Ciutá Vella/Vignerons\|Vignerons]]

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/fuera-de-servicio/k-boom/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/fuera-de-servicio/k-boom/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Yu'an Cheng

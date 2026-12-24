@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ideas-silent/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/ideas-silent/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 [[Personajes/Celestiales/Vigilantes/Fuera de servicio/Silent\|Silent]], Laia Martí, murió en la batalla de St. Clair. Su habilidad innata y hasta el momento desconocida, la proyección espiritual y el registro de almas deja en ese momento un cuerpo extraño dentro de su cuerpo, un órgano negro, de consistencia similar a la de sangre coagulada. En la batalla, su capitán [[Personajes/Celestiales/Vigilantes/Fuera de servicio/Cardo\|Cardo]] consiguió arrastrar su cuerpo hacia la zona segura, siendo herido en el proceso por un proyectil enemigo. Dejando el cadáver al cuidado del hospital de campaña, Cardo vuelve a salir al campo de batalla, donde acabaría falleciendo por culpa de sus múltiples heridas. 

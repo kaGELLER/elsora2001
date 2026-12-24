@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/grupos/mundo-criminal/el-conclave/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/grupos/mundo-criminal/el-conclave/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 #Cónclave 

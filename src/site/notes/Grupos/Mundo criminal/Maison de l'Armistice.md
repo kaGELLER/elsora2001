@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/grupos/mundo-criminal/maison-de-l-armistice/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/grupos/mundo-criminal/maison-de-l-armistice/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 [[Personajes/Humanos y otros/Mas Belyoud\|Mas Belyoud]]

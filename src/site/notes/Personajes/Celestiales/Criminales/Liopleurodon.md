@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/criminales/liopleurodon/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/criminales/liopleurodon/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 #Chiaroscuro

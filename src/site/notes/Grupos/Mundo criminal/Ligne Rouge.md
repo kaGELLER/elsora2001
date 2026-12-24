@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/grupos/mundo-criminal/ligne-rouge/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/grupos/mundo-criminal/ligne-rouge/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Grupo organizado que se encargaba de farmear [[Elementos del mundo/Perla(s) Escarlata\|Perla(s) Escarlata]] a través de convencer a madres de dar a luz en sus instalaciones, forzando a que los niños nazcan cuando brille la Marca, produciendo celestiales y perlas.

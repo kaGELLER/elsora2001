@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/fuera-de-servicio/carabina/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/fuera-de-servicio/carabina/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Jean-Jacques Hebert (1957-1922)

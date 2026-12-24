@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/civiles/tsar/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/civiles/tsar/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 |            |                                           |

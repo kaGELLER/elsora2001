@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/civiles/scirocco/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/civiles/scirocco/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Nombre completo: ??? (no lo conoce)

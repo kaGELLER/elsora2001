@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/activos/elsora/valet/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/activos/elsora/valet/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Angeliki Nikolopoulou

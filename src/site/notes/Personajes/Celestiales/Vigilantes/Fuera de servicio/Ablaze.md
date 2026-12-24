@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/fuera-de-servicio/ablaze/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/fuera-de-servicio/ablaze/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Gimena Falcón (1971-1922)

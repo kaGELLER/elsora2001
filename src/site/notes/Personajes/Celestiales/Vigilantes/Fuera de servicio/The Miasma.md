@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/fuera-de-servicio/the-miasma/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/fuera-de-servicio/the-miasma/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 

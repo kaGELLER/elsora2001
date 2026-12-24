@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/grupos/mundo-criminal/himmsliche-unterstuetzungskooperative/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/grupos/mundo-criminal/himmsliche-unterstuetzungskooperative/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Sociedad que surge tras la división de la [[Grupos/Mundo criminal/Ligne Rouge\|Ligne Rouge]] en múltiples organizaciones.

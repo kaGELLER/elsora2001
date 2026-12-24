@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/lugares/ciudades/elsora/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/lugares/ciudades/elsora/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Segunda ciudad más poblada de la Isla de Megalia, por detrás de la capital, Trinité. Recibe el nombre del árabe al-Shaara (الشارة), traducido literalmente como la insignia.

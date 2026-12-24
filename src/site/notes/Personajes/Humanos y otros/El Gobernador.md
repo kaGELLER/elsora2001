@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/humanos-y-otros/el-gobernador/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/humanos-y-otros/el-gobernador/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Máquina generadora de decisiones, alimentada por big data recogido de la población de Elsora. Como fuente de energía utiliza [[Elementos del mundo/Perla(s) Escarlata\|Perla(s) Escarlata]] en grandes cantidades. 

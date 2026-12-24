@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/grupos/empresas-privadas/proces-futur-co/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/grupos/empresas-privadas/proces-futur-co/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Empresa de [[Personajes/Celestiales/Criminales/Liopleurodon\|Liopleurodon]] de transporte de mercancías y venta mayorista.

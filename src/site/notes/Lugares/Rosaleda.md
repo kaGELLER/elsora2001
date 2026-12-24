@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/lugares/rosaleda/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/lugares/rosaleda/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 La Rosaleda es el mundo paralelo de [[Personajes/Celestiales/Vigilantes/Activos/Elsora/Cónclave\|Cónclave]]. En él, Cónclave puede colocar personas artificialmente, conocidas como "Rosas", y puede traer personas del mundo real, las "Abejas".

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/criminales/chiaroscuro/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/criminales/chiaroscuro/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 #Chiaroscuro

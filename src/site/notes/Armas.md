@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/armas/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/armas/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 ### Moradas

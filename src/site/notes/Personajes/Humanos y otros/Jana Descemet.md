@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/humanos-y-otros/jana-descemet/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/humanos-y-otros/jana-descemet/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 A efectos del público, Primera Embajadora del Pueblo de Elsora.

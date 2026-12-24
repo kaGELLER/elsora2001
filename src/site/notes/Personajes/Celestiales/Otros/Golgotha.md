@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/otros/golgotha/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/otros/golgotha/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 

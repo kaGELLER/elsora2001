@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/activos/elsora/triskel/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/activos/elsora/triskel/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 #Cónclave

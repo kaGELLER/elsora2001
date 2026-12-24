@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/elementos-del-mundo/cubo-perfecto/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/elementos-del-mundo/cubo-perfecto/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Celestial perfecto, divino

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/criminales/myryad/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/criminales/myryad/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Micaela Slavkova, 1979

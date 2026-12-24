@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/grupos/operativos-de-elsora/operativo-dardo/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/grupos/operativos-de-elsora/operativo-dardo/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 [[Personajes/Celestiales/Vigilantes/Activos/Elsora/Synth\|Synth]]

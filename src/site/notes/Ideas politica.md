@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ideas-politica/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/ideas-politica/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Partido anti-celestial - Jana Descemet

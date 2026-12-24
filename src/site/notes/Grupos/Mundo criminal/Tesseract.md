@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/grupos/mundo-criminal/tesseract/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/grupos/mundo-criminal/tesseract/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 #Chiaroscuro

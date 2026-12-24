@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/elementos-del-mundo/perla-s-escarlata/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/elementos-del-mundo/perla-s-escarlata/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Pequeño orbe escarlata que aparece en el nacimiento de un celestial. Otorga habilidades celestiales a humanos, y mejora las de los celestiales.

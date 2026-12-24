@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/lugares/distritos/ciuta-vella/vignerons/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/lugares/distritos/ciuta-vella/vignerons/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 [[Grupos/Operativos de Elsora/Operativo Nova\|Operativo Nova]]

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/fuera-de-servicio/eremita/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/fuera-de-servicio/eremita/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 Ignacio "Natxo" Aroztegui (1966-1997)

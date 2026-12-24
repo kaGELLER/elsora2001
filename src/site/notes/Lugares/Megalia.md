@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/lugares/megalia/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/lugares/megalia/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 [[Lugares/Ciudades/Trinité\|Trinité]]

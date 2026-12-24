@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/grupos/gobierno-e-instituciones/pcoe/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/grupos/gobierno-e-instituciones/pcoe/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 [[Personajes/Humanos y otros/Joan de la Creu\|Joan de la Creu]]

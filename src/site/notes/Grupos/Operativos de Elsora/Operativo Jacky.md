@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/grupos/operativos-de-elsora/operativo-jacky/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/grupos/operativos-de-elsora/operativo-jacky/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 [[Personajes/Celestiales/Vigilantes/Fuera de servicio/Cardo\|Cardo]]

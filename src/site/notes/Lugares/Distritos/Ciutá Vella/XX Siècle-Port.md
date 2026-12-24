@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/lugares/distritos/ciuta-vella/xx-siecle-port/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/lugares/distritos/ciuta-vella/xx-siecle-port/","noteIcon":"2","dg-note-properties":{}}
 ---
 
 [[Grupos/Empresas privadas/Procés Futur, Co\|Procés Futur, Co]]
