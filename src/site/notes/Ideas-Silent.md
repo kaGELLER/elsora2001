@@ -1,0 +1,12 @@
+---
+{"dg-publish":true,"permalink":"/ideas-silent/","dg-note-properties":{}}
+---
+
+[[Personajes/Celestiales/Vigilantes/Fuera de servicio/Silent\|Silent]], Laia Martí, murió en la batalla de St. Clair. Su habilidad innata y hasta el momento desconocida, la proyección espiritual y el registro de almas deja en ese momento un cuerpo extraño dentro de su cuerpo, un órgano negro, de consistencia similar a la de sangre coagulada. En la batalla, su capitán [[Personajes/Celestiales/Vigilantes/Fuera de servicio/Cardo\|Cardo]] consiguió arrastrar su cuerpo hacia la zona segura, siendo herido en el proceso por un proyectil enemigo. Dejando el cadáver al cuidado del hospital de campaña, Cardo vuelve a salir al campo de batalla, donde acabaría falleciendo por culpa de sus múltiples heridas. 
+El cuerpo de Silent sería enterrado posteriormente en el cementerio de Muséu-Noyée, junto a muchos otros celestiales elsorinos que también habían fallecido en el conflicto.
+
+?? - [[Personajes/Celestiales/Criminales/Chiaroscuro\|Chiaroscuro]] se entera de esto -definir cómo-, desentierra el cadáver y obtiene de los restos el cuerpo extraño. Al limpiarlo, obtiene un objeto amorfo reflectante, al que denominará [[Elementos del mundo/Cubo perfecto\|Cubo perfecto]]. El Cubo contenía en su interior una versión alterada de las almas de aquellos con quien Silent mantuvo una relación más cercana (eg. Cobla, Cardo, Onega, Mismatch, etc.)
+Chiaroscuro comienza a experimentar con el cubo junto con su compañero de la universidad [[Personajes/Celestiales/Vigilantes/Activos/Elsora/Cónclave\|Cónclave]], y al pasar tanto tiempo analizando las memorias de la fallecida Silent, comienzan a entender las figuras abstractas que perciben en el cubo como fragmentos de aquellos compañeros que Silent reflejó, inconscientemente. Con el paso de los meses y los años, las memorias que en su día fueron exclusivas de Laia comienzan a calar en las mentes de los investigadores como si fueran propias. Esto provocará, en el futuro, las figuras que Cónclave generará como parte de su [[Lugares/Rosaleda\|Rosaleda]] y generará en Chiaroscuro una sensación de pérdida insaciable, una búsqueda de esas figuras como parte de su pasado.
+
+
+Dentro de la Rosaleda, hay algunos personajes que comparten muchas cosas, incluso el nombre, lo cual se debe a que las percepciones de Silent y Cónclave sobre la misma persona son muy dispares y no encajan como el mismo individuo.

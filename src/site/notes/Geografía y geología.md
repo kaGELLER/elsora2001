@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/geografia-y-geologia/","dg-note-properties":{}}
+---
+
+El centro de la isla cuenta con un macizo montañoso que se expande hacia el noreste de la isla. Fue declarado como el Parque Natural de Megalia por la UNESCO en 1985.
