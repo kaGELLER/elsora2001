@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/grupos/gobierno-e-instituciones/parlamento-autonomico/","noteIcon":"2","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/grupos/gobierno-e-instituciones/parlamento-autonomico/","noteIcon":"2","ctime":"2026-05-17T23:48:56.432+02:00","mtime":"2026-12-24T12:52:58.566+01:00","dg-note-properties":{}}
 ---
 
 [[Personajes/Humanos y otros/Jana Descemet\|Jana Descemet]]

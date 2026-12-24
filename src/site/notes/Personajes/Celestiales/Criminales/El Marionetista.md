@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/criminales/el-marionetista/","noteIcon":"1","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/criminales/el-marionetista/","noteIcon":"1","ctime":"2026-07-24T23:56:28.051+02:00","mtime":"2026-12-24T14:30:56.351+01:00","dg-note-properties":{}}
 ---
 
 Edward Benjamin Goode ()

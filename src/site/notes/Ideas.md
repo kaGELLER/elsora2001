@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ideas/","noteIcon":"2","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/ideas/","noteIcon":"2","ctime":"2026-03-20T19:50:56.736+01:00","mtime":"2026-12-24T12:58:10.014+01:00","dg-note-properties":{}}
 ---
 
 Inicio como grupo criminal (asi Conclave los cookea)

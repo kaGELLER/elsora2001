@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/humanos-y-otros/thierry-dubois/","noteIcon":"1","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/humanos-y-otros/thierry-dubois/","noteIcon":"1","ctime":"2026-01-23T12:47:21.643+01:00","mtime":"2026-12-24T14:33:12.437+01:00","dg-note-properties":{}}
 ---
 
 Exdelegado del gobierno de [[Lugares/Ciudades/Trinité\|Trinité]] en Elsora bajo el gobierno del Árbitro Lorenz Ritter.

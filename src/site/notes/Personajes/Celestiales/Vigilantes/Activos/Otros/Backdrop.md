@@ -1,4 +1,4 @@
 ---
-{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/activos/otros/backdrop/","noteIcon":"1","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/personajes/celestiales/vigilantes/activos/otros/backdrop/","noteIcon":"1","ctime":"2026-06-25T17:24:07.326+02:00","mtime":"2026-12-24T14:32:12.356+01:00","dg-note-properties":{}}
 ---
 

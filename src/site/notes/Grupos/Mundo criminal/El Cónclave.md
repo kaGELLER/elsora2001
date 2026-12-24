@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/grupos/mundo-criminal/el-conclave/","noteIcon":"2","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/grupos/mundo-criminal/el-conclave/","noteIcon":"2","ctime":"2025-12-09T17:30:05.103+01:00","mtime":"2026-12-24T12:53:06.246+01:00","dg-note-properties":{}}
 ---
 
 #Cónclave 

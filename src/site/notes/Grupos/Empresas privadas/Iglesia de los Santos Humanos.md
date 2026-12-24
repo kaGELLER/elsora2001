@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/grupos/empresas-privadas/iglesia-de-los-santos-humanos/","noteIcon":"2","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/grupos/empresas-privadas/iglesia-de-los-santos-humanos/","noteIcon":"2","ctime":"2026-02-05T20:48:54.936+01:00","mtime":"2026-12-24T12:52:48.769+01:00","dg-note-properties":{}}
 ---
 
 [[Personajes/Celestiales/Otros/El Camino\|El Camino]]
