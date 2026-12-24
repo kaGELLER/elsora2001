@@ -1,9 +1,9 @@
 ---
-{"dg-publish":true,"permalink":"/elementos-del-mundo/eventos-historicos/caida-de-st-clair/","noteIcon":"2","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/elementos-del-mundo/eventos-historicos/caida-de-st-clair/","noteIcon":"3","dg-note-properties":{}}
 ---
 
 **La Caída de St. Clair** fue una catástrofe urbana y un hito en la historia de la gestión de crisis superhumanas, ocurrida en 1992. El evento se define por la incursión masiva de los Indeseables (insectos celestiales) y el posterior colapso de la ciudad de [[Lugares/Ciudades/St. Clair\|St. Clair]].
-test
+testtest
 
 ## Primeros Avistamientos
 
